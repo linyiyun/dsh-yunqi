@@ -1,0 +1,5 @@
+- insert:
+    - id: yunqi
+      name: dsh-yunqi
+      # config:
+      #   root: /Users/you/Music/dsh-mp3

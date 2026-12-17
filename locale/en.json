@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Yunqi · Poetry Break",
+    "description": "Play recitation of classical Chinese poetry from a local library, one poem at a time, between coding tasks. Each first-level folder under the library root is one source; play sequentially, shuffled, or loop a single piece across all sources or inside one, with a title-bar button, mini bar, favourites and a sleep timer."
+  }
+}

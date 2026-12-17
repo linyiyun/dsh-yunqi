@@ -1,0 +1,22 @@
+# 本地临时文件与测试产物
+.tmp/
+temp/
+*.tmp
+*.log
+*.dshclaim
+
+# 依赖与安装产物
+node_modules/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+*.swp
+
+# 编辑器 / 工具
+.vscode/
+.idea/
+*.code-workspace
